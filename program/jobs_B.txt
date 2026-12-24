@@ -1,0 +1,121 @@
+# stage B
+tube hllc 1 --speed 600
+tube moc-cubic 1 --speed 600
+tube moc-cubiclim 1 --speed 600
+tube moc-linear 1 --speed 600
+tube hllc 1 --speed 395
+tube moc-cubic 1 --speed 395
+tube moc-cubiclim 1 --speed 395
+tube moc-linear 1 --speed 395
+tube hllc 1 --speed 460
+tube moc-cubic 1 --speed 460
+tube moc-cubiclim 1 --speed 460
+tube moc-linear 1 --speed 460
+tube hllc 1 --speed 380
+tube moc-cubic 1 --speed 380
+tube moc-cubiclim 1 --speed 380
+tube moc-linear 1 --speed 380
+tube hllc 1 --speed 420
+tube moc-cubic 1 --speed 420
+tube moc-cubiclim 1 --speed 420
+tube moc-linear 1 --speed 420
+tube hllc 1 --speed 320
+tube moc-cubic 1 --speed 320
+tube moc-cubiclim 1 --speed 320
+tube moc-linear 1 --speed 320
+tube hllc 1 --speed 405
+tube moc-cubic 1 --speed 405
+tube moc-cubiclim 1 --speed 405
+tube moc-linear 1 --speed 405
+tube hllc 1 --speed 500
+tube moc-cubic 1 --speed 500
+tube moc-cubiclim 1 --speed 500
+tube moc-linear 1 --speed 500
+tube hllc 1 --speed 200
+tube moc-cubic 1 --speed 200
+tube moc-cubiclim 1 --speed 200
+tube moc-linear 1 --speed 200
+fast3 hllc 2 --speed 600
+fast3 moc-cubic 2 --speed 600
+fast3 moc-cubiclim 2 --speed 600
+fast3 moc-linear 2 --speed 600
+fast3 hllc 2 --speed 380
+fast3 moc-cubic 2 --speed 380
+fast3 moc-cubiclim 2 --speed 380
+fast3 moc-linear 2 --speed 380
+fast3 hllc 2 --speed 500
+fast3 moc-cubic 2 --speed 500
+fast3 moc-cubiclim 2 --speed 500
+fast3 moc-linear 2 --speed 500
+fast3 hllc 2 --speed 420
+fast3 moc-cubic 2 --speed 420
+fast3 moc-cubiclim 2 --speed 420
+fast3 moc-linear 2 --speed 420
+fast3 hllc 2 --speed 350
+fast3 moc-cubic 2 --speed 350
+fast3 moc-cubiclim 2 --speed 350
+fast3 moc-linear 2 --speed 350
+thermo3 hllc 2
+thermo3 moc-cubic 2
+thermo3 moc-cubiclim 2
+thermo3 moc-linear 2
+fast1 hllc 2 --speed 600
+fast1 moc-cubic 2 --speed 600
+fast1 moc-cubiclim 2 --speed 600
+fast1 moc-linear 2 --speed 600
+fast1 hllc 2 --speed 380
+fast1 moc-cubic 2 --speed 380
+fast1 moc-cubiclim 2 --speed 380
+fast1 moc-linear 2 --speed 380
+fast1 hllc 2 --speed 420
+fast1 moc-cubic 2 --speed 420
+fast1 moc-cubiclim 2 --speed 420
+fast1 moc-linear 2 --speed 420
+thermo1 hllc 2
+thermo1 moc-cubic 2
+thermo1 moc-cubiclim 2
+thermo1 moc-linear 2
+tube hllc 2 --speed 600 --cf 0.005 0.003
+tube moc-cubic 2 --speed 600 --cf 0.005 0.003
+tube moc-cubiclim 2 --speed 600 --cf 0.005 0.003
+tube moc-linear 2 --speed 600 --cf 0.005 0.003
+tube hllc 2 --speed 380 --cf 0.005 0.003
+tube moc-cubic 2 --speed 380 --cf 0.005 0.003
+tube moc-cubiclim 2 --speed 380 --cf 0.005 0.003
+tube moc-linear 2 --speed 380 --cf 0.005 0.003
+tube hllc 2 --speed 320 --cf 0.005 0.003
+tube moc-cubic 2 --speed 320 --cf 0.005 0.003
+tube moc-cubiclim 2 --speed 320 --cf 0.005 0.003
+tube moc-linear 2 --speed 320 --cf 0.005 0.003
+tube hllc 2 --speed 420 --cf 0.005 0.003
+tube moc-cubic 2 --speed 420 --cf 0.005 0.003
+tube moc-cubiclim 2 --speed 420 --cf 0.005 0.003
+tube moc-linear 2 --speed 420 --cf 0.005 0.003
+tube hllc 2 --speed 350 --cf 0.005 0.003
+tube moc-cubic 2 --speed 350 --cf 0.005 0.003
+tube moc-cubiclim 2 --speed 350 --cf 0.005 0.003
+tube moc-linear 2 --speed 350 --cf 0.005 0.003
+tube hllc 2 --speed 395 --cf 0.005 0.003
+tube moc-cubic 2 --speed 395 --cf 0.005 0.003
+tube moc-cubiclim 2 --speed 395 --cf 0.005 0.003
+tube moc-linear 2 --speed 395 --cf 0.005 0.003
+tube hllc 2 --speed 460 --cf 0.005 0.003
+tube moc-cubic 2 --speed 460 --cf 0.005 0.003
+tube moc-cubiclim 2 --speed 460 --cf 0.005 0.003
+tube moc-linear 2 --speed 460 --cf 0.005 0.003
+tube hllc 2 --speed 260 --cf 0.005 0.003
+tube moc-cubic 2 --speed 260 --cf 0.005 0.003
+tube moc-cubiclim 2 --speed 260 --cf 0.005 0.003
+tube moc-linear 2 --speed 260 --cf 0.005 0.003
+tube moc-cubic 2 --speed 395 --courant 0.5 --tag c05
+tube moc-cubic 2 --speed 395 --iters 6 --tag it6
+tube moc-linear 2 --speed 395 --courant 0.5 --tag c05
+tube moc-cubiclim 2 --speed 395 --courant 0.5 --tag c05
+tube hllc 2 --speed 395 --limiter minmod --tag minmod
+tube hllc 2 --speed 395 --courant 0.2 --tag c02
+tube moc-cubic 2 --speed 600 --courant 0.5 --tag c05
+tube moc-cubic 2 --speed 600 --iters 6 --tag it6
+tube moc-linear 2 --speed 600 --courant 0.5 --tag c05
+tube moc-cubiclim 2 --speed 600 --courant 0.5 --tag c05
+tube hllc 2 --speed 600 --limiter minmod --tag minmod
+tube hllc 2 --speed 600 --courant 0.2 --tag c02

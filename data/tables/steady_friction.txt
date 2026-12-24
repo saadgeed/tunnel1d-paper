@@ -1,0 +1,29 @@
+Undisturbed air ahead of the nose, 380 km/h: limit of the arriving Mach number
+  no friction        0.3329   (area-Mach relation: 0.3328)
+  vehicle wall only  0.2737
+  tunnel wall only   0.2821
+  both               0.2531
+  both, 320 km/h     0.2475
+  both, 380 km/h     0.2531
+  both, 420 km/h     0.2565
+  both, 460 km/h     0.2596
+  both, 500 km/h     0.2624
+  both, 600 km/h     0.2683
+
+With the state 20 m ahead of the nose taken from the finite-volume runs (2 m grid):
+  closed tunnel, 350 km/h, end of the run at speed (not choked)
+      V = 350 km/h; arriving Mach number in the run 0.247, steady limit 0.249; Mach number at the rear end of the body: steady 0.816, run 0.784
+  closed tunnel, 380 km/h, at the onset
+      V = 380 km/h; arriving Mach number in the run 0.254, steady limit 0.252; Mach number at the rear end of the body: steady 1.000, run 0.990
+  closed tunnel, 420 km/h, at the onset
+      V = 420 km/h; arriving Mach number in the run 0.257, steady limit 0.255; Mach number at the rear end of the body: steady 1.000, run 0.991
+  closed tunnel, 600 km/h run, at the onset (accelerating)
+      V = 469 km/h; arriving Mach number in the run 0.263, steady limit 0.259; Mach number at the rear end of the body: steady 1.000, run 0.995
+  long tunnel, 380 km/h, end of run (not choked)
+      V = 380 km/h; arriving Mach number in the run 0.236, steady limit 0.252; Mach number at the rear end of the body: steady 0.614, run 0.610
+  long tunnel, 420 km/h, end of run (not choked)
+      V = 420 km/h; arriving Mach number in the run 0.249, steady limit 0.256; Mach number at the rear end of the body: steady 0.725, run 0.718
+  long tunnel, 460 km/h, end of run (not choked)
+      V = 460 km/h; arriving Mach number in the run 0.258, steady limit 0.258; Mach number at the rear end of the body: steady 0.938, run 0.883
+  long tunnel, 600 km/h, end of run (choked)
+      V = 600 km/h; arriving Mach number in the run 0.267, steady limit 0.266; Mach number at the rear end of the body: steady 1.000, run 1.024

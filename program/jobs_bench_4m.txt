@@ -1,0 +1,8 @@
+thermo3 hllc 4
+thermo3 moc-cubic 4
+thermo3 moc-cubiclim 4
+thermo3 moc-linear 4
+thermo1 hllc 4
+thermo1 moc-cubic 4
+thermo1 moc-cubiclim 4
+thermo1 moc-linear 4

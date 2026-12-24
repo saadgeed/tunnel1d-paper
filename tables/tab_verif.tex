@@ -1,0 +1,12 @@
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{Shock tube, 800 cells} & \multicolumn{3}{c}{Smooth wave, cell size 0.625 m} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Scheme & $L_1$ error & order & mass change & $L_1$ error & order & mass change \\
+\midrule
+FV (HLLC) & $9.1\times10^{-4}$ & 0.81 & round-off & $2.2\times10^{-3}$ & 1.93 & round-off \\
+MoC, cubic & $5.1\times10^{-3}$ & 0.30 & $4.9\times10^{-4}$ & $5.0\times10^{-6}$ & 3.00 & $1.1\times10^{-10}$ \\
+MoC, limited cubic & $4.8\times10^{-3}$ & 0.23 & $4.5\times10^{-3}$ & $4.3\times10^{-5}$ & 2.27 & $-2.4\times10^{-8}$ \\
+MoC, linear & $6.7\times10^{-3}$ & 0.31 & $3.9\times10^{-3}$ & $2.4\times10^{-2}$ & 0.95 & $8.4\times10^{-7}$ \\
+\bottomrule
+\end{tabular}

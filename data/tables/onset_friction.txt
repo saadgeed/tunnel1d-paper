@@ -1,0 +1,21 @@
+Early limit, case of the paper: air pushed ahead and Mach number of the arriving flow
+  320 km/h: u1 =  17.6 m/s, arriving Mach number 0.207
+  380 km/h: u1 =  25.6 m/s, arriving Mach number 0.231
+  420 km/h: u1 =  31.9 m/s, arriving Mach number 0.244
+  460 km/h: u1 =  39.1 m/s, arriving Mach number 0.255
+Onset of choking (frictionless critical speed 407.6 km/h)
+  factor  L =   200 m  Cf x 0.00  Phi =  0.00   early  407.7 km/h   late  407.6 km/h
+  factor  L =   200 m  Cf x 0.25  Phi =  0.60   early  441.9 km/h   late  363.2 km/h
+  factor  L =   200 m  Cf x 0.50  Phi =  1.20   early  463.4 km/h   late  336.6 km/h
+  factor  L =   200 m  Cf x 1.00  Phi =  2.41   early  494.6 km/h   late  300.6 km/h
+  factor  L =   200 m  Cf x 1.50  Phi =  3.61   early  518.6 km/h   late  275.8 km/h
+  factor  L =   200 m  Cf x 2.00  Phi =  4.82   early  539.0 km/h   late  256.9 km/h
+  factor  L =   200 m  Cf x 3.00  Phi =  7.23   early  573.9 km/h   late  229.2 km/h
+  factor  L =   200 m  Cf x 4.00  Phi =  9.64   early  604.4 km/h   late  209.4 km/h
+  length  L =   100 m  Cf x 1.00  Phi =  1.20   early  462.5 km/h   late  346.5 km/h
+  length  L =   300 m  Cf x 1.00  Phi =  3.61   early  516.5 km/h   late  271.6 km/h
+  length  L =   400 m  Cf x 1.00  Phi =  4.82   early  533.9 km/h   late  250.5 km/h
+  length  L =   600 m  Cf x 1.00  Phi =  7.23   early  562.4 km/h   late  220.8 km/h
+  length  L =   800 m  Cf x 1.00  Phi =  9.64   early  586.0 km/h   late  200.1 km/h
+  tunnel  wall only, case values, Phi =  1.81   early  454.8 km/h   late  338.6 km/h
+  vehicle wall only, case values, Phi =  0.60   early  473.9 km/h   late  335.1 km/h

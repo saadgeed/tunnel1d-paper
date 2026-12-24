@@ -1,0 +1,4 @@
+tube hllc 2 --speed 460 --window -3400 400 4 0.25 --tag wide
+tube moc-cubic 2 --speed 460 --window -3400 400 4 0.25 --tag wide
+tube moc-linear 2 --speed 460 --window -3400 400 4 0.25 --tag wide
+tube moc-cubiclim 2 --speed 460 --window -3400 400 4 0.25 --tag wide

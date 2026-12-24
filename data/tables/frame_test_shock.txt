@@ -1,0 +1,62 @@
+==============================================================================================================
+A single shock in a plain tube, three frames (2 m grid unless noted)
+==============================================================================================================
+sound speed ahead of the shock 340.3 m/s; the shock travels 200 m in frame A
+frame A  pressure ratio  1.2 (shock Mach number 1.082)  hllc         : exact speed  +368.3, computed  +368.4 m/s; mass error  -0.00 % of the mass through the shock; pressure behind / exact 1.0000, highest 1.0000
+frame A  pressure ratio  1.2 (shock Mach number 1.082)  moc-cubic    : exact speed  +368.3, computed  +370.5 m/s; mass error  +0.14 % of the mass through the shock; pressure behind / exact 1.0003, highest 1.0081
+frame A  pressure ratio  1.2 (shock Mach number 1.082)  moc-cubiclim : exact speed  +368.3, computed  +372.4 m/s; mass error  +0.22 % of the mass through the shock; pressure behind / exact 1.0001, highest 1.0013
+frame A  pressure ratio  1.2 (shock Mach number 1.082)  moc-linear   : exact speed  +368.3, computed  +370.6 m/s; mass error  +0.18 % of the mass through the shock; pressure behind / exact 1.0002, highest 1.0005
+frame A  pressure ratio  2.0 (shock Mach number 1.363)  hllc         : exact speed  +463.7, computed  +463.7 m/s; mass error  -0.00 % of the mass through the shock; pressure behind / exact 1.0000, highest 1.0000
+frame A  pressure ratio  2.0 (shock Mach number 1.363)  moc-cubic    : exact speed  +463.7, computed  +465.3 m/s; mass error  +2.58 % of the mass through the shock; pressure behind / exact 1.0076, highest 1.0280
+frame A  pressure ratio  2.0 (shock Mach number 1.363)  moc-cubiclim : exact speed  +463.7, computed  +472.9 m/s; mass error  +3.64 % of the mass through the shock; pressure behind / exact 1.0081, highest 1.0154
+frame A  pressure ratio  2.0 (shock Mach number 1.363)  moc-linear   : exact speed  +463.7, computed  +467.9 m/s; mass error  +2.94 % of the mass through the shock; pressure behind / exact 1.0090, highest 1.0103
+frame A  pressure ratio  5.0 (shock Mach number 2.104)  hllc         : exact speed  +716.1, computed  +716.0 m/s; mass error  +0.00 % of the mass through the shock; pressure behind / exact 1.0000, highest 1.0001
+frame A  pressure ratio  5.0 (shock Mach number 2.104)  moc-cubic    : exact speed  +716.1, computed  +652.8 m/s; mass error -12.52 % of the mass through the shock; pressure behind / exact 0.9785, highest 1.0137
+frame A  pressure ratio  5.0 (shock Mach number 2.104)  moc-cubiclim : exact speed  +716.1, computed  +671.3 m/s; mass error  -0.63 % of the mass through the shock; pressure behind / exact 1.0165, highest 1.0421
+frame A  pressure ratio  5.0 (shock Mach number 2.104)  moc-linear   : exact speed  +716.1, computed  +673.2 m/s; mass error  +3.32 % of the mass through the shock; pressure behind / exact 1.0405, highest 1.0406
+frame A  pressure ratio 10.0 (shock Mach number 2.952)  hllc         : exact speed +1004.5, computed +1004.4 m/s; mass error  -0.00 % of the mass through the shock; pressure behind / exact 1.0000, highest 1.0002
+frame A  pressure ratio 10.0 (shock Mach number 2.952)  moc-cubic    : exact speed +1004.5, computed  +836.1 m/s; mass error -54.39 % of the mass through the shock; pressure behind / exact 0.9201, highest 1.0037
+frame A  pressure ratio 10.0 (shock Mach number 2.952)  moc-cubiclim : exact speed +1004.5, computed  +862.2 m/s; mass error -22.98 % of the mass through the shock; pressure behind / exact 1.0257, highest 1.0380
+frame A  pressure ratio 10.0 (shock Mach number 2.952)  moc-linear   : exact speed +1004.5, computed  +875.3 m/s; mass error -10.88 % of the mass through the shock; pressure behind / exact 1.0727, highest 1.0731
+frame B  pressure ratio  1.2 (shock Mach number 1.082)  hllc         : exact speed   +14.0, computed   +14.5 m/s; mass error  -0.00 % of the mass through the shock; pressure behind / exact 1.0000, highest 1.0003
+frame B  pressure ratio  1.2 (shock Mach number 1.082)  moc-cubic    : exact speed   +14.0, computed    +0.1 m/s; mass error  -0.71 % of the mass through the shock; pressure behind / exact 1.0044, highest 1.0894
+frame B  pressure ratio  1.2 (shock Mach number 1.082)  moc-cubiclim : exact speed   +14.0, computed    +0.0 m/s; mass error  -0.58 % of the mass through the shock; pressure behind / exact 1.0009, highest 1.0027
+frame B  pressure ratio  1.2 (shock Mach number 1.082)  moc-linear   : exact speed   +14.0, computed    +0.0 m/s; mass error  -0.57 % of the mass through the shock; pressure behind / exact 1.0010, highest 1.0023
+frame B  pressure ratio  2.0 (shock Mach number 1.363)  hllc         : exact speed   +61.7, computed   +61.6 m/s; mass error  +0.00 % of the mass through the shock; pressure behind / exact 0.9998, highest 1.0035
+frame B  pressure ratio  2.0 (shock Mach number 1.363)  moc-cubic    : exact speed   +61.7, computed    -0.0 m/s; mass error  -6.97 % of the mass through the shock; pressure behind / exact 1.0704, highest 1.2601
+frame B  pressure ratio  2.0 (shock Mach number 1.363)  moc-cubiclim : exact speed   +61.7, computed    +0.0 m/s; mass error  -7.60 % of the mass through the shock; pressure behind / exact 1.0238, highest 1.0446
+frame B  pressure ratio  2.0 (shock Mach number 1.363)  moc-linear   : exact speed   +61.7, computed    +0.0 m/s; mass error  -7.30 % of the mass through the shock; pressure behind / exact 1.0243, highest 1.0316
+frame B  pressure ratio  5.0 (shock Mach number 2.104)  hllc         : exact speed  +187.9, computed  +187.7 m/s; mass error  -0.00 % of the mass through the shock; pressure behind / exact 1.0002, highest 1.0225
+frame B  pressure ratio  5.0 (shock Mach number 2.104)  moc-cubic    : exact speed  +187.9, computed    +0.0 m/s; mass error -33.59 % of the mass through the shock; pressure behind / exact 1.2078, highest 1.5483
+frame B  pressure ratio  5.0 (shock Mach number 2.104)  moc-cubiclim : exact speed  +187.9, computed    +0.0 m/s; mass error -33.31 % of the mass through the shock; pressure behind / exact 1.1539, highest 1.3003
+frame B  pressure ratio  5.0 (shock Mach number 2.104)  moc-linear   : exact speed  +187.9, computed    +0.0 m/s; mass error -33.81 % of the mass through the shock; pressure behind / exact 1.1427, highest 1.1777
+frame B  pressure ratio 10.0 (shock Mach number 2.952)  hllc         : exact speed  +332.1, computed  +332.0 m/s; mass error  -0.00 % of the mass through the shock; pressure behind / exact 0.9998, highest 1.0175
+frame B  pressure ratio 10.0 (shock Mach number 2.952)  moc-cubic    : exact speed  +332.1 m/s; broke down at 0.0035 s
+frame B  pressure ratio 10.0 (shock Mach number 2.952)  moc-cubiclim : exact speed  +332.1, computed    -0.2 m/s; mass error -42.03 % of the mass through the shock; pressure behind / exact 1.3445, highest 1.4736
+frame B  pressure ratio 10.0 (shock Mach number 2.952)  moc-linear   : exact speed  +332.1, computed    -0.2 m/s; mass error -53.78 % of the mass through the shock; pressure behind / exact 1.2643, highest 1.3535
+frame C  pressure ratio  1.2 (shock Mach number 1.082)  hllc         : exact speed    +0.0, computed    -0.0 m/s; mass error  -0.00 % of the mass through the shock; pressure behind / exact 1.0000, highest 1.0000
+frame C  pressure ratio  1.2 (shock Mach number 1.082)  moc-cubic    : exact speed    +0.0, computed    -0.0 m/s; mass error  -0.19 % of the mass through the shock; pressure behind / exact 1.0040, highest 1.0910
+frame C  pressure ratio  1.2 (shock Mach number 1.082)  moc-cubiclim : exact speed    +0.0, computed    +0.0 m/s; mass error  -0.06 % of the mass through the shock; pressure behind / exact 1.0009, highest 1.0024
+frame C  pressure ratio  1.2 (shock Mach number 1.082)  moc-linear   : exact speed    +0.0, computed    +0.0 m/s; mass error  -0.04 % of the mass through the shock; pressure behind / exact 1.0010, highest 1.0019
+frame C  pressure ratio  2.0 (shock Mach number 1.363)  hllc         : exact speed    +0.0, computed    +0.0 m/s; mass error  +0.00 % of the mass through the shock; pressure behind / exact 1.0000, highest 1.0000
+frame C  pressure ratio  2.0 (shock Mach number 1.363)  moc-cubic    : exact speed    +0.0, computed    -0.0 m/s; mass error  +0.69 % of the mass through the shock; pressure behind / exact 1.0723, highest 1.2877
+frame C  pressure ratio  2.0 (shock Mach number 1.363)  moc-cubiclim : exact speed    +0.0, computed    +0.0 m/s; mass error  +0.54 % of the mass through the shock; pressure behind / exact 1.0234, highest 1.0499
+frame C  pressure ratio  2.0 (shock Mach number 1.363)  moc-linear   : exact speed    +0.0, computed    +0.0 m/s; mass error  +0.88 % of the mass through the shock; pressure behind / exact 1.0239, highest 1.0367
+frame C  pressure ratio  5.0 (shock Mach number 2.104)  hllc         : exact speed    +0.0, computed    -0.0 m/s; mass error  +0.00 % of the mass through the shock; pressure behind / exact 1.0002, highest 1.0004
+frame C  pressure ratio  5.0 (shock Mach number 2.104)  moc-cubic    : exact speed    +0.0, computed    +0.0 m/s; mass error  -3.05 % of the mass through the shock; pressure behind / exact 1.2476, highest 1.6326
+frame C  pressure ratio  5.0 (shock Mach number 2.104)  moc-cubiclim : exact speed    +0.0, computed    +0.0 m/s; mass error  +5.89 % of the mass through the shock; pressure behind / exact 1.1491, highest 1.2452
+frame C  pressure ratio  5.0 (shock Mach number 2.104)  moc-linear   : exact speed    +0.0, computed    +0.0 m/s; mass error  +8.77 % of the mass through the shock; pressure behind / exact 1.1452, highest 1.1635
+frame C  pressure ratio 10.0 (shock Mach number 2.952)  hllc         : exact speed    +0.0, computed    +0.1 m/s; mass error  -0.00 % of the mass through the shock; pressure behind / exact 1.0000, highest 1.0010
+frame C  pressure ratio 10.0 (shock Mach number 2.952)  moc-cubic    : exact speed    +0.0 m/s; broke down at 0.0039 s
+frame C  pressure ratio 10.0 (shock Mach number 2.952)  moc-cubiclim : exact speed    +0.0, computed    +0.0 m/s; mass error  +6.36 % of the mass through the shock; pressure behind / exact 1.2427, highest 1.4505
+frame C  pressure ratio 10.0 (shock Mach number 2.952)  moc-linear   : exact speed    +0.0, computed    +0.0 m/s; mass error +13.46 % of the mass through the shock; pressure behind / exact 1.2390, highest 1.3002
+
+frame A and B on the 1 m grid (does the error fall with the grid?):
+frame A  pressure ratio  5.0  moc-cubiclim : exact speed  +716.1, computed  +671.2 m/s; mass error  -0.46 %
+frame A  pressure ratio  5.0  moc-linear   : exact speed  +716.1, computed  +673.4 m/s; mass error  +3.33 %
+frame A  pressure ratio 10.0  moc-cubiclim : exact speed +1004.5, computed  +861.7 m/s; mass error -23.42 %
+frame A  pressure ratio 10.0  moc-linear   : exact speed +1004.5, computed  +875.1 m/s; mass error -10.96 %
+frame B  pressure ratio  5.0  moc-cubiclim : exact speed  +187.9, computed    +0.0 m/s; mass error -34.66 %
+frame B  pressure ratio  5.0  moc-linear   : exact speed  +187.9, computed    +0.0 m/s; mass error -34.64 %
+frame B  pressure ratio 10.0  moc-cubiclim : exact speed  +332.1, computed    -0.1 m/s; mass error -47.34 %
+frame B  pressure ratio 10.0  moc-linear   : exact speed  +332.1, computed    -0.1 m/s; mass error -58.08 %

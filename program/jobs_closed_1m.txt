@@ -1,0 +1,3 @@
+fast3 hllc 1 --speed 380
+fast3 moc-cubic 1 --speed 380
+fast3 moc-cubiclim 1 --speed 380

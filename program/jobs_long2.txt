@@ -1,0 +1,2 @@
+tube hllc 2 --speed 460 --t_hold 60 --length 30000 --x0 12000 --tag long
+tube hllc 2 --speed 500 --t_hold 60 --length 30000 --x0 12000 --tag long

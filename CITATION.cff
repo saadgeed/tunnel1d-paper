@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this program or its data, please cite the paper named under preferred-citation."
+title: "tunnel1d: a finite-volume scheme and a method of characteristics for train-induced tunnel flow on one physical model (program and data)"
+type: software
+version: 1.0.0
+date-released: "2026-12-24"
+license: MIT
+authors:
+  - family-names: "Saad"
+    given-names: "Mohammad"
+    orcid: "https://orcid.org/0009-0003-5044-6799"
+    affiliation: "GEED Simulations Pvt Ltd"
+  # TODO(co-authors, if any, and the order)
+keywords:
+  - tunnel aerodynamics
+  - method of characteristics
+  - finite-volume method
+  - HLLC
+  - choked flow
+  - conservation
+preferred-citation:
+  type: unpublished
+  title: "Comparison of finite-volume and characteristics schemes for subsonic and choked train-induced tunnel flows"
+  authors:
+    - family-names: "Saad"
+      given-names: "Mohammad"
+      orcid: "https://orcid.org/0009-0003-5044-6799"
+    # TODO(co-authors, if any, and the order)
+  year: 2026
+  notes: "Manuscript submitted for publication"

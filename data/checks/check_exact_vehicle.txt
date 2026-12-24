@@ -1,0 +1,20 @@
+== 3. Vehicle at 100 m/s in a long frictionless tunnel (Rudolf 1998, table 6.2) ==
+   pressure alongside the vehicle against the exact steady solution
+   exact pressure drop alongside the body: 3064.4 Pa of 10000 Pa
+scheme        dx [m]  body err  ramp err   ahead p   ahead u  mass change  energy err  time [s]
+HLLC            4.00    0.1785    0.2816    163.79     3.953     1.18e-16    1.11e-16       5.1
+HLLC            2.00    0.0496    0.1095     37.48     0.910     0.00e+00   -7.90e-17      31.7
+HLLC            1.00    0.0099    0.0347      6.38     0.155     0.00e+00    2.73e-17     140.2
+MoC linear      4.00    0.5427    2.8621   -348.96    -8.613    -5.62e-02   -6.30e-02       9.0
+MoC linear      2.00    0.1890    0.3273   -149.84    -3.666    -1.84e-03   -2.89e-03      24.6
+MoC linear      1.00    0.0493    0.1332    -54.63    -1.331    -7.37e-04   -1.22e-03      80.3
+MoC cubic       4.00    0.0558    0.1354    -44.03    -1.072    -4.04e-04   -5.24e-04      10.3
+MoC cubic       2.00    0.0091    0.0305     -7.20    -0.175    -7.20e-05   -8.89e-05      34.3
+MoC cubic       1.00    0.0015    0.0107     -1.00    -0.024    -1.13e-05   -1.39e-05     120.2
+MoC limited cubic    4.00    0.0315    0.1288     10.19     0.247    -1.34e-05   -1.91e-04      12.0
+MoC limited cubic    2.00    0.0030    0.0366     15.37     0.373     1.30e-04    1.10e-04      38.4
+MoC limited cubic    1.00    0.0016    0.0135      7.02     0.171     7.16e-05    7.14e-05     161.5
+   body err, ramp err: largest pressure error as a fraction of the exact drop
+   ahead p [Pa], ahead u [m/s]: mean over 50..250 m ahead of the nose (exact: 0, 0)
+   energy err: (energy - start energy - work of the vehicle) / start energy
+

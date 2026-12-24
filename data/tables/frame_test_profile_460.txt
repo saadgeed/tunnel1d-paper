@@ -1,0 +1,8 @@
+ 460 km/h, grid moving with the vehicle, start from the exact state, hllc, 2 m, 9 s:
+   t =  9.00 s: supersonic zone ends    15.0 m from the tail tip, largest Mach 1.34, drag   19.01 kN (at 4.5 s:   19.01), p behind     -304 Pa, p ahead   +859 Pa, mass flow behind / alongside / ahead  420.3 /  420.4 /  420.3 kg/s   [34 s]
+ 460 km/h, grid moving with the vehicle, start from the exact state, moc-cubic, 2 m, 9 s:
+   t =  9.00 s: supersonic zone ends    15.0 m from the tail tip, largest Mach 1.64, drag   11.10 kN (at 4.5 s:   11.57), p behind     +431 Pa, p ahead   +807 Pa, mass flow behind / alongside / ahead  431.0 /  420.3 /  422.2 kg/s   [43 s]
+ 460 km/h, grid moving with the vehicle, start from the exact state, moc-cubiclim, 2 m, 9 s:
+   t =  9.00 s: supersonic zone ends    15.0 m from the tail tip, largest Mach 1.59, drag   12.98 kN (at 4.5 s:   13.22), p behind     +230 Pa, p ahead   +793 Pa, mass flow behind / alongside / ahead  427.9 /  420.3 /  422.8 kg/s   [48 s]
+ 460 km/h, grid moving with the vehicle, start from the exact state, moc-linear, 2 m, 9 s:
+   t =  9.00 s: supersonic zone ends    13.0 m from the tail tip, largest Mach 1.49, drag   23.19 kN (at 4.5 s:   23.37), p behind     +287 Pa, p ahead   +414 Pa, mass flow behind / alongside / ahead  435.6 /  423.4 /  436.9 kg/s   [28 s]

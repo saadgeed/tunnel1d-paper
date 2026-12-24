@@ -1,0 +1,29 @@
+==============================================================================================================
+The choked vehicle: grid moving with the vehicle against grid fixed in the tunnel
+==============================================================================================================
+
+460 km/h. Exact: drag 19.14 kN, p behind -306 Pa, p ahead +862 Pa, mass flow 420.1 kg/s, Mach number ahead of the shock 1.474
+ grid fixed in the vehicle, start from the exact state, hllc, 2 m:
+   t = 12.00 s: supersonic zone ends    15.0 m from the tail tip, largest Mach 1.34, drag   19.01 kN (at 6.0 s:   19.01), p behind     -304 Pa, p ahead   +859 Pa, mass flow behind / alongside / ahead  420.3 /  420.3 /  420.3 kg/s   [71 s]
+ grid fixed in the vehicle, start from the exact state, moc-cubic, 2 m:
+   t = 12.00 s: supersonic zone ends    15.0 m from the tail tip, largest Mach 1.62, drag   11.44 kN (at 6.0 s:   11.56), p behind     +431 Pa, p ahead   +807 Pa, mass flow behind / alongside / ahead  430.9 /  420.3 /  422.2 kg/s   [82 s]
+ grid fixed in the vehicle, start from the exact state, moc-cubiclim, 2 m:
+   t = 12.00 s: supersonic zone ends    15.0 m from the tail tip, largest Mach 1.60, drag   12.78 kN (at 6.0 s:   13.22), p behind     +230 Pa, p ahead   +793 Pa, mass flow behind / alongside / ahead  427.9 /  420.3 /  422.8 kg/s   [90 s]
+ grid fixed in the vehicle, start from the exact state, moc-linear, 2 m:
+   t = 12.00 s: supersonic zone ends    13.0 m from the tail tip, largest Mach 1.49, drag   23.10 kN (at 6.0 s:   23.37), p behind     +287 Pa, p ahead   +414 Pa, mass flow behind / alongside / ahead  435.6 /  423.4 /  436.9 kg/s   [51 s]
+ grid fixed in the vehicle, start from the uniform state, hllc, 2 m:
+   t = 12.00 s: supersonic zone ends    15.0 m from the tail tip, largest Mach 1.34, drag   19.20 kN (at 6.0 s:   19.78), p behind     -308 Pa, p ahead   +871 Pa, mass flow behind / alongside / ahead  420.0 /  419.2 /  419.6 kg/s   [70 s]
+ grid fixed in the vehicle, start from the uniform state, moc-cubic, 2 m:
+   t = 12.00 s: supersonic zone ends    15.5 m from the tail tip, largest Mach 1.62, drag   11.21 kN (at 6.0 s:   12.25), p behind     +430 Pa, p ahead   +797 Pa, mass flow behind / alongside / ahead  431.3 /  420.5 /  422.9 kg/s   [74 s]
+ grid fixed in the vehicle, start from the uniform state, moc-cubiclim, 2 m:
+   t = 12.00 s: supersonic zone ends    15.0 m from the tail tip, largest Mach 1.59, drag   13.78 kN (at 6.0 s:   14.95), p behind     +227 Pa, p ahead   +841 Pa, mass flow behind / alongside / ahead  427.1 /  419.8 /  421.1 kg/s   [87 s]
+ grid fixed in the vehicle, start from the uniform state, moc-linear, 2 m:
+   t = 12.00 s: supersonic zone ends    13.0 m from the tail tip, largest Mach 1.49, drag   24.08 kN (at 6.0 s:   25.73), p behind     +276 Pa, p ahead   +491 Pa, mass flow behind / alongside / ahead  434.4 /  422.7 /  434.3 kg/s   [48 s]
+ grid fixed in the tunnel, start from the exact state, hllc, 2 m:
+   t = 12.00 s: supersonic zone ends    15.0 m from the tail tip, largest Mach 1.24, drag   19.17 kN (at 6.0 s:   19.15), p behind     -306 Pa, p ahead   +865 Pa, mass flow behind / alongside / ahead  420.1 /  420.1 /  420.1 kg/s   [64 s]
+ grid fixed in the tunnel, start from the exact state, moc-cubic, 2 m:
+   t = 12.00 s: supersonic zone ends  -700.0 m from the tail tip, largest Mach 2.12, drag   97.85 kN (at 6.0 s:   97.85), p behind   -13172 Pa, p ahead   +871 Pa, mass flow behind / alongside / ahead  419.3 /  419.7 /  419.8 kg/s   [84 s]
+ grid fixed in the tunnel, start from the exact state, moc-cubiclim, 2 m:
+   t = 12.00 s: supersonic zone ends  -700.0 m from the tail tip, largest Mach 2.12, drag   97.89 kN (at 6.0 s:   97.89), p behind   -13170 Pa, p ahead   +867 Pa, mass flow behind / alongside / ahead  419.4 /  420.2 /  420.0 kg/s   [59 s]
+ grid fixed in the tunnel, start from the exact state, moc-linear, 2 m:
+   t = 12.00 s: supersonic zone ends  -700.0 m from the tail tip, largest Mach 2.09, drag  101.33 kN (at 6.0 s:  101.35), p behind   -13125 Pa, p ahead   +715 Pa, mass flow behind / alongside / ahead  421.2 /  420.4 /  425.7 kg/s   [25 s]

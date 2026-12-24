@@ -1,0 +1,8 @@
+# long hold near the critical speed: 30 km tube, tail starts at 12 km, 60 s at constant speed
+tube hllc 2 --speed 420 --t_hold 60 --length 30000 --x0 12000 --tag long
+tube moc-cubic 2 --speed 405 --t_hold 60 --length 30000 --x0 12000 --tag long
+tube moc-cubiclim 2 --speed 405 --t_hold 60 --length 30000 --x0 12000 --tag long
+tube moc-linear 2 --speed 395 --t_hold 60 --length 30000 --x0 12000 --tag long
+tube hllc 2 --speed 405 --t_hold 60 --length 30000 --x0 12000 --tag long
+tube moc-cubic 2 --speed 395 --t_hold 60 --length 30000 --x0 12000 --tag long
+tube hllc 2 --speed 395 --t_hold 60 --length 30000 --x0 12000 --tag long

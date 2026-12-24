@@ -1,0 +1,24 @@
+\begin{tabular}{llrrrcc}
+\toprule
+Case & scheme & cell size & highest $p - p_0$ & lowest $p - p_0$ & mass & energy \\
+ & & [m] & at T5 [Pa] & at T1 [Pa] & change & error \\
+\midrule
+no friction & FV (HLLC) & 4 & 253 & $-$116 & round-off & round-off \\
+ & FV (HLLC) & 2 & 131 & $-$73 & round-off & round-off \\
+ & MoC, cubic & 4 & 93 & $-$96 & $3.0\times10^{-4}$ & $5.7\times10^{-4}$ \\
+ & MoC, cubic & 2 & 103 & $-$88 & $3.4\times10^{-5}$ & $7.0\times10^{-5}$ \\
+ & MoC, limited cubic & 4 & 177 & $-$70 & $2.1\times10^{-3}$ & $2.2\times10^{-3}$ \\
+ & MoC, limited cubic & 2 & 144 & $-$73 & $9.2\times10^{-4}$ & $1.1\times10^{-3}$ \\
+ & MoC, linear & 4 & 92 & $-$100 & $6.7\times10^{-4}$ & $4.0\times10^{-3}$ \\
+ & MoC, linear & 2 & 101 & $-$83 & $4.0\times10^{-4}$ & $1.6\times10^{-3}$ \\
+\addlinespace
+friction & FV (HLLC) & 4 & 3147 & $-$1280 & round-off & round-off \\
+ & FV (HLLC) & 2 & 3031 & $-$1242 & round-off & round-off \\
+ & MoC, cubic & 4 & 3005 & $-$1237 & $2.7\times10^{-4}$ & $5.4\times10^{-4}$ \\
+ & MoC, cubic & 2 & 3007 & $-$1235 & $2.4\times10^{-5}$ & $5.6\times10^{-5}$ \\
+ & MoC, limited cubic & 4 & 3077 & $-$1239 & $1.3\times10^{-3}$ & $1.5\times10^{-3}$ \\
+ & MoC, limited cubic & 2 & 3032 & $-$1236 & $6.1\times10^{-4}$ & $7.2\times10^{-4}$ \\
+ & MoC, linear & 4 & 2992 & $-$1222 & $9.9\times10^{-4}$ & $4.0\times10^{-3}$ \\
+ & MoC, linear & 2 & 3003 & $-$1225 & $6.4\times10^{-4}$ & $1.6\times10^{-3}$ \\
+\bottomrule
+\end{tabular}

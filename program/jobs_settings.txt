@@ -1,0 +1,12 @@
+tube moc-cubic 2 --speed 395 --courant 0.5 --tag c05
+tube moc-cubic 2 --speed 395 --iters 6 --tag it6
+tube moc-linear 2 --speed 395 --courant 0.5 --tag c05
+tube moc-cubiclim 2 --speed 395 --courant 0.5 --tag c05
+tube hllc 2 --speed 395 --limiter minmod --tag minmod
+tube hllc 2 --speed 395 --courant 0.2 --tag c02
+tube moc-cubic 2 --speed 600 --courant 0.5 --tag c05
+tube moc-cubic 2 --speed 600 --iters 6 --tag it6
+tube moc-linear 2 --speed 600 --courant 0.5 --tag c05
+tube moc-cubiclim 2 --speed 600 --courant 0.5 --tag c05
+tube hllc 2 --speed 600 --limiter minmod --tag minmod
+tube hllc 2 --speed 600 --courant 0.2 --tag c02

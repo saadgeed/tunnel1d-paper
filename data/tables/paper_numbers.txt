@@ -1,0 +1,244 @@
+
+====================================================================================================
+Section 5.3 - the benchmark at 320 km/h (thermo3 with friction, thermo1 without)
+====================================================================================================
+thermo3 hllc          4 m: highest T5  3146.7 Pa, lowest T1  -1279.7 Pa, largest mass change 4.4e-16; spread of the relative mass flow V1..V4 at constant speed: mean 0.20 %, largest 2-s mean 0.48 %
+thermo3 moc-cubic     4 m: highest T5  3004.8 Pa, lowest T1  -1237.3 Pa, largest mass change 2.7e-04; spread of the relative mass flow V1..V4 at constant speed: mean 0.71 %, largest 2-s mean 0.83 %
+thermo3 moc-cubiclim  4 m: highest T5  3076.8 Pa, lowest T1  -1239.5 Pa, largest mass change 1.3e-03; spread of the relative mass flow V1..V4 at constant speed: mean 0.65 %, largest 2-s mean 0.71 %
+thermo3 moc-linear    4 m: highest T5  2991.6 Pa, lowest T1  -1222.0 Pa, largest mass change 9.9e-04; spread of the relative mass flow V1..V4 at constant speed: mean 0.51 %, largest 2-s mean 0.98 %
+thermo3 hllc          2 m: highest T5  3030.7 Pa, lowest T1  -1242.1 Pa, largest mass change 4.4e-16; spread of the relative mass flow V1..V4 at constant speed: mean 0.16 %, largest 2-s mean 0.46 %
+thermo3 moc-cubic     2 m: highest T5  3006.9 Pa, lowest T1  -1234.8 Pa, largest mass change 2.4e-05; spread of the relative mass flow V1..V4 at constant speed: mean 0.21 %, largest 2-s mean 0.48 %
+thermo3 moc-cubiclim  2 m: highest T5  3032.2 Pa, lowest T1  -1235.8 Pa, largest mass change 6.1e-04; spread of the relative mass flow V1..V4 at constant speed: mean 0.20 %, largest 2-s mean 0.42 %
+thermo3 moc-linear    2 m: highest T5  3002.8 Pa, lowest T1  -1224.7 Pa, largest mass change 6.4e-04; spread of the relative mass flow V1..V4 at constant speed: mean 0.23 %, largest 2-s mean 0.66 %
+thermo1 hllc          4 m: highest T5   252.9 Pa, lowest T1   -115.7 Pa, largest mass change 6.7e-16
+thermo1 moc-cubic     4 m: highest T5    93.4 Pa, lowest T1    -96.1 Pa, largest mass change 3.0e-04
+thermo1 moc-cubiclim  4 m: highest T5   177.5 Pa, lowest T1    -69.7 Pa, largest mass change 2.1e-03
+thermo1 moc-linear    4 m: highest T5    91.9 Pa, lowest T1    -99.6 Pa, largest mass change 6.7e-04
+thermo1 hllc          2 m: highest T5   131.5 Pa, lowest T1    -73.1 Pa, largest mass change 4.4e-16
+thermo1 moc-cubic     2 m: highest T5   102.9 Pa, lowest T1    -88.2 Pa, largest mass change 3.4e-05
+thermo1 moc-cubiclim  2 m: highest T5   144.1 Pa, lowest T1    -73.0 Pa, largest mass change 9.2e-04
+thermo1 moc-linear    2 m: highest T5   101.5 Pa, lowest T1    -83.2 Pa, largest mass change 4.0e-04
+ratio of the pressures with and without friction (FV, 2 m): highest T5 23, lowest T1 17
+
+====================================================================================================
+Section 6.1 - runs with 60 s at constant speed (30 km tunnel, 2 m grid): slices of 4 s
+====================================================================================================
+columns: start of the slice after the speed is reached [s], p_b - p0, p_1 - p0, p_2 - p0 [Pa], drag [N], largest Mach number
+395 km/h hllc: exact p_b -4711, p_1 0, p_2 0 Pa, drag 0 N
+     16    -4492.1     54.3      -21.5      1274   0.809
+     26    -4492.2     54.3      -21.5      1273   0.809
+     36    -4492.2     54.3      -21.5      1273   0.809
+     46    -4492.2     54.3      -21.5      1273   0.809
+     56    -4492.2     54.3      -21.5      1273   0.809
+395 km/h moc-cubic: exact p_b -4711, p_1 0, p_2 0 Pa, drag 0 N
+     16    -4735.6    -10.0        1.8         7   0.838
+     26    -4735.6    -10.1        1.9         7   0.838
+     36    -4736.0    -10.1        1.9         7   0.838
+     46    -4735.7    -10.1        1.9         6   0.838
+     56    -4736.1    -10.1        1.9         6   0.838
+395 km/h moc-linear: exact p_b -4711, p_1 0, p_2 0 Pa, drag 0 N; Mach 1 reached 35.3 s after the speed
+     16    -5567.8   -212.7       13.0      5159   0.908
+     26    -5703.6   -234.3       16.3      5125   0.921
+     36    -6025.5   -314.2   -10780.6     94711   2.081
+     46    -6426.3   -350.9   -13232.4     94282   2.082
+     56    -6502.1   -357.3   -13232.2     94211   2.082
+405 km/h hllc: exact p_b -5636, p_1 0, p_2 0 Pa, drag 0 N
+     16    -5128.9     70.6      -27.3      1631   0.874
+     26    -5129.6     70.3      -27.3      1628   0.874
+     36    -5129.6     70.3      -27.2      1628   0.874
+     46    -5129.5     70.3      -27.2      1628   0.874
+     56    -5129.5     70.3      -27.3      1628   0.874
+405 km/h moc-cubic: exact p_b -5636, p_1 0, p_2 0 Pa, drag 0 N
+     16    -5733.3    -14.3        3.0       -23   0.953
+     26    -5753.6    -18.6        3.9       -82   0.958
+     36    -5755.5    -18.8        4.0       -87   0.959
+     46    -5757.6    -19.1        4.1       -89   0.959
+     56    -5757.4    -19.2        4.1       -90   0.959
+405 km/h moc-cubiclim: exact p_b -5636, p_1 0, p_2 0 Pa, drag 0 N
+     16    -5681.6     20.2       -5.4       634   0.925
+     26    -5704.5     14.7       -4.2       560   0.927
+     36    -5710.3     13.5       -3.9       543   0.928
+     46    -5713.0     12.9       -3.8       535   0.928
+     56    -5714.2     12.7       -3.8       532   0.929
+420 km/h hllc: exact p_b -6330, p_1 200, p_2 -75 Pa, drag 4554 N
+     16    -6177.5    209.3      -77.6      4714   1.052
+     26    -6222.5    204.8      -76.7      4651   1.052
+     36    -6224.9    203.5      -76.4      4631   1.052
+     46    -6225.2    203.0      -76.3      4625   1.052
+     56    -6225.3    202.9      -76.3      4624   1.052
+460 km/h hllc: exact p_b -5953, p_1 862, p_2 -306 Pa, drag 19142 N
+     16    -5682.9    870.5     -308.6     19325   1.217
+     26    -5682.6    869.8     -308.5     19318   1.216
+     36    -5682.6    869.8     -308.5     19317   1.216
+     46    -5682.6    869.8     -308.5     19317   1.216
+     56    -5682.6    869.8     -308.5     19317   1.217
+500 km/h hllc: exact p_b -5561, p_1 1549, p_2 -517 Pa, drag 33522 N
+     16    -5449.8   1556.7     -519.5     33664   1.353
+     26    -5482.7   1553.9     -518.9     33624   1.355
+     36    -5491.4   1553.0     -518.8     33610   1.353
+     46    -5493.4   1552.6     -518.7     33604   1.355
+     56    -5493.7   1552.4     -518.6     33601   1.354
+
+====================================================================================================
+Section 6.2 - below the critical speed (long tunnel, 20 s at speed, last 4 s)
+====================================================================================================
+320 km/h 2 m hllc         : error of p_b     31.6 Pa =   1.39 % of the suction (sensitivity relations with the run's own errors:     32.9 Pa); mass flow -0.278 %; loss of total pressure in the nose    7.8 Pa, in the tail   21.1 Pa; drag   0.54 kN; p_1    20.6 Pa; largest Mach number 0.556
+320 km/h 2 m moc-cubic    : error of p_b     -1.1 Pa =  -0.05 % of the suction (sensitivity relations with the run's own errors:     -1.0 Pa); mass flow +0.024 %; loss of total pressure in the nose   -1.3 Pa, in the tail    0.5 Pa; drag   0.04 kN; p_1    -0.7 Pa; largest Mach number 0.560
+320 km/h 2 m moc-cubiclim : error of p_b     11.8 Pa =   0.52 % of the suction (sensitivity relations with the run's own errors:     12.1 Pa); mass flow -0.101 %; loss of total pressure in the nose    8.4 Pa, in the tail    7.0 Pa; drag   0.28 kN; p_1    14.8 Pa; largest Mach number 0.558
+320 km/h 2 m moc-linear   : error of p_b     -7.8 Pa =  -0.35 % of the suction (sensitivity relations with the run's own errors:     -7.4 Pa); mass flow +0.065 %; loss of total pressure in the nose   -2.2 Pa, in the tail   -0.4 Pa; drag   2.48 kN; p_1    -5.0 Pa; largest Mach number 0.560
+380 km/h 2 m hllc         : error of p_b    115.8 Pa =   2.94 % of the suction (sensitivity relations with the run's own errors:    123.4 Pa); mass flow -0.438 %; loss of total pressure in the nose   10.5 Pa, in the tail   43.8 Pa; drag   0.99 kN; p_1    41.3 Pa; largest Mach number 0.739
+380 km/h 2 m moc-cubic    : error of p_b     -8.5 Pa =  -0.22 % of the suction (sensitivity relations with the run's own errors:     -7.8 Pa); mass flow +0.061 %; loss of total pressure in the nose   -6.0 Pa, in the tail    1.1 Pa; drag   0.04 kN; p_1    -5.2 Pa; largest Mach number 0.752
+380 km/h 2 m moc-cubiclim : error of p_b     -0.1 Pa =  -0.00 % of the suction (sensitivity relations with the run's own errors:     -0.9 Pa); mass flow -0.060 %; loss of total pressure in the nose   21.7 Pa, in the tail    1.5 Pa; drag   0.48 kN; p_1    20.9 Pa; largest Mach number 0.749
+380 km/h 2 m moc-linear   : error of p_b   -163.8 Pa =  -4.16 % of the suction (sensitivity relations with the run's own errors:   -159.5 Pa); mass flow +0.509 %; loss of total pressure in the nose  -27.6 Pa, in the tail  -30.2 Pa; drag   4.26 kN; p_1   -81.2 Pa; largest Mach number 0.762
+395 km/h 4 m hllc         : error of p_b    783.4 Pa =  16.63 % of the suction (sensitivity relations with the run's own errors:    989.1 Pa); mass flow -2.383 %; loss of total pressure in the nose   74.1 Pa, in the tail  232.2 Pa; drag   5.58 kN; p_1   235.6 Pa; largest Mach number 0.760
+395 km/h 4 m moc-cubic    : error of p_b   -177.4 Pa =  -3.77 % of the suction (sensitivity relations with the run's own errors:   -161.1 Pa); mass flow +0.579 %; loss of total pressure in the nose  -49.6 Pa, in the tail   -8.0 Pa; drag   0.11 kN; p_1   -58.8 Pa; largest Mach number 0.872
+395 km/h 4 m moc-cubiclim : error of p_b    -85.4 Pa =  -1.81 % of the suction (sensitivity relations with the run's own errors:    -89.5 Pa); mass flow +0.028 %; loss of total pressure in the nose   45.0 Pa, in the tail  -10.1 Pa; drag   1.55 kN; p_1    19.1 Pa; largest Mach number 0.840
+395 km/h 4 m moc-linear   : error of p_b  -1782.0 Pa = -37.83 % of the suction (sensitivity relations with the run's own errors:   -916.0 Pa); mass flow +2.179 %; loss of total pressure in the nose -224.2 Pa, in the tail  691.3 Pa; drag  96.20 kN; p_1  -448.6 Pa; largest Mach number 2.047
+395 km/h 2 m hllc         : error of p_b    218.5 Pa =   4.64 % of the suction (sensitivity relations with the run's own errors:    241.4 Pa); mass flow -0.544 %; loss of total pressure in the nose   11.0 Pa, in the tail   59.1 Pa; drag   1.27 kN; p_1    54.3 Pa; largest Mach number 0.809
+395 km/h 2 m moc-cubic    : error of p_b    -24.8 Pa =  -0.53 % of the suction (sensitivity relations with the run's own errors:    -22.6 Pa); mass flow +0.105 %; loss of total pressure in the nose  -11.0 Pa, in the tail    1.4 Pa; drag   0.01 kN; p_1   -10.0 Pa; largest Mach number 0.838
+395 km/h 2 m moc-cubiclim : error of p_b    -10.1 Pa =  -0.21 % of the suction (sensitivity relations with the run's own errors:    -12.0 Pa); mass flow -0.041 %; loss of total pressure in the nose   23.7 Pa, in the tail   -0.7 Pa; drag   0.54 kN; p_1    19.6 Pa; largest Mach number 0.830
+395 km/h 2 m moc-linear   : error of p_b   -857.8 Pa = -18.21 % of the suction (sensitivity relations with the run's own errors:   -679.0 Pa); mass flow +1.417 %; loss of total pressure in the nose  -59.1 Pa, in the tail -106.8 Pa; drag   5.16 kN; p_1  -212.8 Pa; largest Mach number 0.908
+395 km/h 1 m hllc         : error of p_b     43.0 Pa =   0.91 % of the suction (sensitivity relations with the run's own errors:     45.3 Pa); mass flow -0.093 %; loss of total pressure in the nose    0.3 Pa, in the tail   11.7 Pa; drag   0.22 kN; p_1     9.3 Pa; largest Mach number 0.824
+395 km/h 1 m moc-cubic    : error of p_b     -2.9 Pa =  -0.06 % of the suction (sensitivity relations with the run's own errors:     -2.4 Pa); mass flow +0.018 %; loss of total pressure in the nose   -2.3 Pa, in the tail    0.9 Pa; drag   0.00 kN; p_1    -1.5 Pa; largest Mach number 0.829
+395 km/h 1 m moc-cubiclim : error of p_b      0.3 Pa =   0.01 % of the suction (sensitivity relations with the run's own errors:     -0.5 Pa); mass flow -0.026 %; loss of total pressure in the nose   10.1 Pa, in the tail   -0.2 Pa; drag   0.19 kN; p_1     9.5 Pa; largest Mach number 0.827
+395 km/h 1 m moc-linear   : error of p_b   -213.4 Pa =  -4.53 % of the suction (sensitivity relations with the run's own errors:   -202.6 Pa); mass flow +0.418 %; loss of total pressure in the nose  -25.7 Pa, in the tail  -30.7 Pa; drag   2.43 kN; p_1   -75.4 Pa; largest Mach number 0.846
+405 km/h 2 m hllc         : error of p_b    507.2 Pa =   9.00 % of the suction (sensitivity relations with the run's own errors:    685.8 Pa); mass flow -0.681 %; loss of total pressure in the nose   10.7 Pa, in the tail   79.5 Pa; drag   1.63 kN; p_1    70.6 Pa; largest Mach number 0.874
+405 km/h 2 m moc-cubic    : error of p_b    -97.6 Pa =  -1.73 % of the suction (sensitivity relations with the run's own errors:    -86.5 Pa); mass flow +0.137 %; loss of total pressure in the nose  -12.5 Pa, in the tail   -1.7 Pa; drag  -0.02 kN; p_1   -14.3 Pa; largest Mach number 0.953
+405 km/h 2 m moc-cubiclim : error of p_b    -45.8 Pa =  -0.81 % of the suction (sensitivity relations with the run's own errors:    -48.9 Pa); mass flow -0.007 %; loss of total pressure in the nose   25.0 Pa, in the tail   -3.0 Pa; drag   0.64 kN; p_1    20.2 Pa; largest Mach number 0.925
+405 km/h 2 m moc-linear   : error of p_b   -730.6 Pa = -12.96 % of the suction (sensitivity relations with the run's own errors:   -358.0 Pa); mass flow +0.481 %; loss of total pressure in the nose -133.0 Pa, in the tail  304.8 Pa; drag  95.34 kN; p_1  -192.9 Pa; largest Mach number 2.083
+
+====================================================================================================
+Section 6.3 - from the critical speed upwards (long tunnel, 2 m grid, last 4 s)
+====================================================================================================
+420 km/h hllc         : p_1    209.3 (exact   199.9), p_b  -6177.9 ( -6330.3), p_2     -77.6 (  -75.2) Pa, mass flow  404.84 ( 405.06) kg/s, drag    4.71 (  4.55) kN, Mach at mid-body 0.985, largest 1.052
+420 km/h moc-cubic    : p_1    207.7 (exact   199.9), p_b  -5884.7 ( -6330.3), p_2  -13248.2 (  -75.2) Pa, mass flow  404.75 ( 405.06) kg/s, drag   93.80 (  4.55) kN, Mach at mid-body 0.957, largest 2.114
+420 km/h moc-cubiclim : p_1    217.4 (exact   199.9), p_b  -6003.8 ( -6330.3), p_2  -13246.4 (  -75.2) Pa, mass flow  404.98 ( 405.06) kg/s, drag   94.03 (  4.55) kN, Mach at mid-body 0.969, largest 2.114
+420 km/h moc-linear   : p_1     50.1 (exact   199.9), p_b  -6245.3 ( -6330.3), p_2  -13191.7 (  -75.2) Pa, mass flow  405.33 ( 405.06) kg/s, drag   96.97 (  4.55) kN, Mach at mid-body 0.993, largest 2.085
+440 km/h hllc         : p_1    535.9 (exact   528.1), p_b  -5947.1 ( -6143.1), p_2    -195.3 ( -192.8) Pa, mass flow  412.32 ( 412.54) kg/s, drag   12.03 ( 11.88) kN, Mach at mid-body 0.981, largest 1.162
+440 km/h moc-cubic    : p_1    533.2 (exact   528.1), p_b  -5683.1 ( -6143.1), p_2  -13210.3 ( -192.8) Pa, mass flow  412.26 ( 412.54) kg/s, drag   95.78 ( 11.88) kN, Mach at mid-body 0.957, largest 2.114
+440 km/h moc-cubiclim : p_1    550.8 (exact   528.1), p_b  -5692.4 ( -6143.1), p_2  -13209.3 ( -192.8) Pa, mass flow  412.20 ( 412.54) kg/s, drag   96.18 ( 11.88) kN, Mach at mid-body 0.958, largest 2.114
+440 km/h moc-linear   : p_1    381.0 (exact   528.1), p_b  -6063.5 ( -6143.1), p_2  -13158.6 ( -192.8) Pa, mass flow  412.77 ( 412.54) kg/s, drag   99.20 ( 11.88) kN, Mach at mid-body 0.993, largest 2.088
+460 km/h hllc         : p_1    870.5 (exact   862.2), p_b  -5682.9 ( -5952.5), p_2    -308.6 ( -305.6) Pa, mass flow  419.85 ( 420.14) kg/s, drag   19.33 ( 19.14) kN, Mach at mid-body 0.975, largest 1.217
+460 km/h moc-cubic    : p_1    869.6 (exact   862.2), p_b  -5479.2 ( -5952.5), p_2  -13171.9 ( -305.6) Pa, mass flow  419.81 ( 420.14) kg/s, drag   97.88 ( 19.14) kN, Mach at mid-body 0.957, largest 2.114
+460 km/h moc-cubiclim : p_1    883.6 (exact   862.2), p_b  -5544.1 ( -5952.5), p_2  -13170.6 ( -305.6) Pa, mass flow  419.93 ( 420.14) kg/s, drag   98.20 ( 19.14) kN, Mach at mid-body 0.962, largest 2.114
+460 km/h moc-linear   : p_1    718.3 (exact   862.2), p_b  -5877.5 ( -5952.5), p_2  -13124.8 ( -305.6) Pa, mass flow  420.31 ( 420.14) kg/s, drag  101.47 ( 19.14) kN, Mach at mid-body 0.994, largest 2.091
+500 km/h hllc         : p_1   1556.7 (exact  1548.9), p_b  -5450.0 ( -5560.8), p_2    -519.5 ( -517.4) Pa, mass flow  435.50 ( 435.68) kg/s, drag   33.66 ( 33.52) kN, Mach at mid-body 0.990, largest 1.353
+500 km/h moc-cubic    : p_1   1558.9 (exact  1548.9), p_b  -5059.4 ( -5560.8), p_2  -13093.3 ( -517.4) Pa, mass flow  435.33 ( 435.68) kg/s, drag  102.16 ( 33.52) kN, Mach at mid-body 0.956, largest 2.114
+500 km/h moc-cubiclim : p_1   1567.3 (exact  1548.9), p_b  -5443.1 ( -5560.8), p_2  -13091.9 ( -517.4) Pa, mass flow  435.74 ( 435.68) kg/s, drag  102.37 ( 33.52) kN, Mach at mid-body 0.990, largest 2.114
+500 km/h moc-linear   : p_1   1411.8 (exact  1548.9), p_b  -5498.7 ( -5560.8), p_2  -13055.2 ( -517.4) Pa, mass flow  435.76 ( 435.68) kg/s, drag  106.12 ( 33.52) kN, Mach at mid-body 0.995, largest 2.097
+550 km/h hllc         : p_1   2450.1 (exact  2442.6), p_b  -4971.7 ( -5051.1), p_2    -759.3 ( -757.5) Pa, mass flow  455.62 ( 455.75) kg/s, drag   51.37 ( 51.22) kN, Mach at mid-body 0.993, largest 1.501
+550 km/h moc-cubic    : p_1   2454.7 (exact  2442.6), p_b  -4513.5 ( -5051.1), p_2  -12990.3 ( -757.5) Pa, mass flow  455.39 ( 455.75) kg/s, drag  107.70 ( 51.22) kN, Mach at mid-body 0.955, largest 2.114
+550 km/h moc-cubiclim : p_1   2462.4 (exact  2442.6), p_b  -4970.2 ( -5051.1), p_2  -12990.0 ( -757.5) Pa, mass flow  455.84 ( 455.75) kg/s, drag  107.93 ( 51.22) kN, Mach at mid-body 0.993, largest 2.115
+550 km/h moc-linear   : p_1   2315.8 (exact  2442.6), p_b  -5012.4 ( -5051.1), p_2  -12964.4 ( -757.5) Pa, mass flow  455.74 ( 455.75) kg/s, drag  112.15 ( 51.22) kN, Mach at mid-body 0.997, largest 2.103
+600 km/h hllc         : p_1   3384.3 (exact  3376.4), p_b  -4501.2 ( -4518.5), p_2    -973.6 ( -972.0) Pa, mass flow  476.51 ( 476.56) kg/s, drag   68.80 ( 68.65) kN, Mach at mid-body 0.998, largest 1.621
+600 km/h moc-cubic    : p_1   3391.9 (exact  3376.4), p_b  -4695.1 ( -4518.5), p_2  -12882.6 ( -972.0) Pa, mass flow  476.59 ( 476.56) kg/s, drag  113.50 ( 68.65) kN, Mach at mid-body 1.015, largest 2.115
+600 km/h moc-cubiclim : p_1   3396.2 (exact  3376.4), p_b  -4499.9 ( -4518.5), p_2  -12882.9 ( -972.0) Pa, mass flow  476.71 ( 476.56) kg/s, drag  113.69 ( 68.65) kN, Mach at mid-body 0.999, largest 2.115
+600 km/h moc-linear   : p_1   3262.7 (exact  3376.4), p_b  -4513.8 ( -4518.5), p_2  -12869.0 ( -972.0) Pa, mass flow  476.50 ( 476.56) kg/s, drag  118.43 ( 68.65) kN, Mach at mid-body 1.000, largest 2.109
+600 km/h FV: local mass flow rho (V - u) A / exact between 0.956 and 1.099; more than 1 % off from xi = -20 m to 12 m (tail tip at 0); Mach number above 1.05 from xi = 10 to 20 m, largest 1.66 (exact ahead of the shock 1.82)
+600 km/h FV, 4 m grid: largest Mach number relative to the vehicle in the last field 1.49
+600 km/h FV, 2 m grid: largest Mach number relative to the vehicle in the last field 1.66
+600 km/h FV, 1 m grid: largest Mach number relative to the vehicle in the last field 1.75
+
+====================================================================================================
+Section 6.3 - the jump that ends the wake of the characteristics solutions, 460 km/h, 2 m grid
+====================================================================================================
+moc-cubic: jump 2561 m behind the tail tip (wake 2.56 km long); it falls behind at the vehicle speed 127.8 m/s
+   wake side: 1828 Pa, 0.0403 kg/m3, -405.4 m/s (Mach 2.12 relative to the vehicle); other side: 16166 Pa, 0.0876 kg/m3, -18.3 m/s; pressure ratio 8.8
+   speed of a shock with this pressure ratio +295 m/s; from the balance of mass +312 m/s; of momentum +525 m/s; the jump: 0
+   mass flow into the jump 318.7 kg/s, out of it 31.2 kg/s: lost 287.5 kg/s = 68 % of the flow past the vehicle (420.1 kg/s)
+moc-cubiclim: jump 2555 m behind the tail tip (wake 2.55 km long); it falls behind at the vehicle speed 127.8 m/s
+   wake side: 1829 Pa, 0.0403 kg/m3, -405.2 m/s (Mach 2.12 relative to the vehicle); other side: 16088 Pa, 0.1039 kg/m3, -17.1 m/s; pressure ratio 8.8
+   speed of a shock with this pressure ratio +293 m/s; from the balance of mass +229 m/s; of momentum +526 m/s; the jump: 0
+   mass flow into the jump 318.8 kg/s, out of it 34.6 kg/s: lost 284.1 kg/s = 68 % of the flow past the vehicle (420.1 kg/s)
+moc-linear: jump 2567 m behind the tail tip (wake 2.57 km long); it falls behind at the vehicle speed 127.8 m/s
+   wake side: 1875 Pa, 0.0406 kg/m3, -403.5 m/s (Mach 2.09 relative to the vehicle); other side: 15538 Pa, 0.1095 kg/m3, -8.6 m/s; pressure ratio 8.3
+   speed of a shock with this pressure ratio +281 m/s; from the balance of mass +224 m/s; of momentum +456 m/s; the jump: 0
+   mass flow into the jump 319.8 kg/s, out of it 18.3 kg/s: lost 301.5 kg/s = 72 % of the flow past the vehicle (420.1 kg/s)
+
+====================================================================================================
+Sections 7.2 and 7.3 - closed tunnel with friction (fast3)
+====================================================================================================
+320 km/h 2 m hllc         : largest Mach 0.61; highest T5 3031 Pa (+0.00 % against FV) at 110.3 s, brakes at 100.0 s
+320 km/h 2 m moc-cubic    : largest Mach 0.61; highest T5 3007 Pa (-0.79 % against FV) at 110.3 s, brakes at 100.0 s; mass lost at the brakes 0.0 %, at the stop 0.0 %, at the end 0.0 %
+320 km/h 2 m moc-cubiclim : largest Mach 0.61; highest T5 3032 Pa (+0.05 % against FV) at 110.3 s, brakes at 100.0 s; mass lost at the brakes -0.0 %, at the stop -0.1 %, at the end -0.1 %
+320 km/h 2 m moc-linear   : largest Mach 0.61; highest T5 3003 Pa (-0.92 % against FV) at 110.3 s, brakes at 100.0 s; mass lost at the brakes -0.0 %, at the stop -0.0 %, at the end -0.0 %
+350 km/h 2 m hllc         : largest Mach 0.79; highest T5 5792 Pa (+0.00 % against FV) at 96.4 s, brakes at 91.4 s
+350 km/h 2 m moc-cubic    : largest Mach 0.79; highest T5 5733 Pa (-1.01 % against FV) at 96.4 s, brakes at 91.4 s; mass lost at the brakes 0.0 %, at the stop 0.0 %, at the end 0.0 %
+350 km/h 2 m moc-cubiclim : largest Mach 0.79; highest T5 5785 Pa (-0.11 % against FV) at 96.4 s, brakes at 91.4 s; mass lost at the brakes -0.1 %, at the stop -0.1 %, at the end -0.1 %
+350 km/h 2 m moc-linear   : largest Mach 0.81; highest T5 5593 Pa (-3.43 % against FV) at 96.4 s, brakes at 91.4 s; mass lost at the brakes 0.3 %, at the stop 0.3 %, at the end 0.3 %
+380 km/h 2 m hllc         : largest Mach 1.06, Mach 1 from 81.0 s (vehicle at 380 km/h) to 84.9 s; highest T5 7539 Pa (+0.00 % against FV) at 89.7 s, brakes at 84.2 s
+380 km/h 2 m moc-cubic    : largest Mach 2.33, Mach 1 from 76.8 s (vehicle at 380 km/h) to 107.7 s; highest T5 7513 Pa (-0.35 % against FV) at 89.7 s, brakes at 84.2 s; mass lost at the brakes 5.1 %, at the stop 0.4 %, at the end 25.5 %; rate while moving 0.36 %/s, after the stop 0.84 %/s; broke down at 107.7 s
+380 km/h 2 m moc-cubiclim : largest Mach 1.92, Mach 1 from 77.8 s (vehicle at 380 km/h) to 140.6 s; highest T5 7561 Pa (+0.29 % against FV) at 89.7 s, brakes at 84.2 s; mass lost at the brakes 1.6 %, at the stop 10.9 %, at the end 28.4 %; rate while moving 0.33 %/s, after the stop 0.58 %/s
+380 km/h 2 m moc-linear   : largest Mach 1.88, Mach 1 from 69.6 s (vehicle at 380 km/h) to 140.6 s; highest T5 7147 Pa (-5.21 % against FV) at 89.7 s, brakes at 84.2 s; mass lost at the brakes 4.9 %, at the stop 17.0 %, at the end 33.6 %; rate while moving 0.41 %/s, after the stop 0.55 %/s
+380 km/h 1 m hllc         : largest Mach 1.15, Mach 1 from 78.7 s (vehicle at 380 km/h) to 85.8 s; highest T5 7526 Pa (+0.00 % against FV) at 89.7 s, brakes at 84.2 s
+380 km/h 1 m moc-cubic    : largest Mach 1.92, Mach 1 from 76.3 s (vehicle at 380 km/h) to 107.8 s; highest T5 7521 Pa (-0.07 % against FV) at 89.7 s, brakes at 84.2 s; mass lost at the brakes 5.4 %, at the stop 0.9 %, at the end 25.6 %; rate while moving 0.58 %/s, after the stop 0.83 %/s; broke down at 107.9 s
+380 km/h 1 m moc-cubiclim : largest Mach 1.92, Mach 1 from 77.2 s (vehicle at 380 km/h) to 140.6 s; highest T5 7531 Pa (+0.06 % against FV) at 89.7 s, brakes at 84.2 s; mass lost at the brakes 1.7 %, at the stop 11.1 %, at the end 28.8 %; rate while moving 0.33 %/s, after the stop 0.59 %/s
+420 km/h 2 m hllc         : largest Mach 1.29, Mach 1 from 58.1 s (vehicle at 420 km/h) to 82.4 s; highest T5 9267 Pa (+0.00 % against FV) at 82.5 s, brakes at 76.2 s
+420 km/h 2 m moc-cubic    : largest Mach 2.64, Mach 1 from 50.4 s (vehicle at 420 km/h) to 68.7 s; highest T5 4814 Pa (-48.06 % against FV) at 68.7 s, brakes at 76.2 s; mass lost at the brakes nan %, at the stop 0.0 %, at the end 8.7 %; rate while moving 0.00 %/s, after the stop 0.29 %/s; broke down at 68.8 s
+420 km/h 2 m moc-cubiclim : largest Mach 2.40, Mach 1 from 52.4 s (vehicle at 420 km/h) to 135.4 s; highest T5 9288 Pa (+0.22 % against FV) at 82.5 s, brakes at 76.2 s; mass lost at the brakes 4.0 %, at the stop 13.4 %, at the end 30.6 %; rate while moving 0.25 %/s, after the stop 0.57 %/s
+420 km/h 2 m moc-linear   : largest Mach 1.90, Mach 1 from 45.5 s (vehicle at 420 km/h) to 135.4 s; highest T5 8778 Pa (-5.28 % against FV) at 82.6 s, brakes at 76.2 s; mass lost at the brakes 8.4 %, at the stop 20.6 %, at the end 37.1 %; rate while moving 0.34 %/s, after the stop 0.55 %/s
+500 km/h 2 m hllc         : largest Mach 1.57, Mach 1 from 32.6 s (vehicle at 469 km/h) to 78.9 s; highest T5 11931 Pa (+0.00 % against FV) at 72.6 s, brakes at 64.0 s
+500 km/h 2 m moc-cubic    : largest Mach 1.95, Mach 1 from 31.8 s (vehicle at 458 km/h) to 40.6 s; highest T5 601 Pa (-94.96 % against FV) at 40.6 s, brakes at 64.0 s; mass lost at the brakes nan %, at the stop -0.0 %, at the end 4.2 %; rate while moving 0.00 %/s, after the stop 0.14 %/s; broke down at 40.7 s
+500 km/h 2 m moc-cubiclim : largest Mach 1.94, Mach 1 from 32.0 s (vehicle at 461 km/h) to 128.7 s; highest T5 11947 Pa (+0.13 % against FV) at 72.6 s, brakes at 64.0 s; mass lost at the brakes 3.9 %, at the stop 14.1 %, at the end 31.6 %; rate while moving 0.21 %/s, after the stop 0.58 %/s
+500 km/h 2 m moc-linear   : largest Mach 1.92, Mach 1 from 31.6 s (vehicle at 455 km/h) to 128.7 s; highest T5 11510 Pa (-3.53 % against FV) at 72.5 s, brakes at 64.0 s; mass lost at the brakes 6.9 %, at the stop 20.4 %, at the end 37.3 %; rate while moving 0.30 %/s, after the stop 0.56 %/s
+600 km/h 2 m hllc         : largest Mach 1.69, Mach 1 from 32.6 s (vehicle at 469 km/h) to 75.6 s; highest T5 13576 Pa (+0.00 % against FV) at 74.3 s, brakes at 53.3 s
+600 km/h 2 m moc-cubic    : largest Mach 1.96, Mach 1 from 31.8 s (vehicle at 458 km/h) to 41.0 s; highest T5 647 Pa (-95.24 % against FV) at 41.0 s, brakes at 53.3 s; mass lost at the brakes nan %, at the stop -0.0 %, at the end 4.4 %; rate while moving 0.00 %/s, after the stop 0.15 %/s; broke down at 41.0 s
+600 km/h 2 m moc-cubiclim : largest Mach 1.96, Mach 1 from 32.0 s (vehicle at 461 km/h) to 125.0 s; highest T5 13595 Pa (+0.14 % against FV) at 74.3 s, brakes at 53.3 s; mass lost at the brakes 2.1 %, at the stop 13.0 %, at the end 31.0 %; rate while moving 0.21 %/s, after the stop 0.60 %/s
+600 km/h 2 m moc-linear   : largest Mach 1.94, Mach 1 from 31.6 s (vehicle at 455 km/h) to 125.0 s; highest T5 12985 Pa (-4.36 % against FV) at 74.3 s, brakes at 53.3 s; mass lost at the brakes 4.0 %, at the stop 18.9 %, at the end 36.2 %; rate while moving 0.30 %/s, after the stop 0.58 %/s
+
+380 km/h, FV, 2 m, during the run at constant speed (V4 = 20 m ahead of the nose, V1 = 20 m behind the tail):
+   t  27.5 s: p 20 m ahead   1643 Pa, 20 m behind  -1411 Pa, ratio 1.22; air 20 m ahead 22.8 m/s; relative Mach number arriving 0.240, front end of the body 0.50, rear end 0.64
+   t  41.1 s: p 20 m ahead   1793 Pa, 20 m behind  -1729 Pa, ratio 1.27; air 20 m ahead 20.8 m/s; relative Mach number arriving 0.245, front end of the body 0.51, rear end 0.70
+   t  59.9 s: p 20 m ahead   2992 Pa, 20 m behind  -1365 Pa, ratio 1.32; air 20 m ahead 18.0 m/s; relative Mach number arriving 0.250, front end of the body 0.52, rear end 0.78
+   t  84.2 s: p 20 m ahead   6346 Pa, 20 m behind   -140 Pa, ratio 1.44; air 20 m ahead 15.0 m/s; relative Mach number arriving 0.253, front end of the body 0.53, rear end 1.02
+
+380 km/h: the flow past the standing vehicle at the end of the run
+   hllc          t 140.6 s: largest Mach 0.02 at xi 22 m; alongside the body at most 0.02; subsonic everywhere; absolute pressure at the front end of the tunnel 16372 Pa
+   moc-cubic     t 107.5 s: largest Mach 1.83 at xi 2 m; alongside the body at most 0.96; supersonic from xi -110 to 18 m; absolute pressure at the front end of the tunnel 9062 Pa
+   moc-cubiclim  t 140.1 s: largest Mach 1.81 at xi 2 m; alongside the body at most 0.97; supersonic from xi -46 to 18 m; absolute pressure at the front end of the tunnel 309 Pa
+   moc-linear    t 140.2 s: largest Mach 1.74 at xi 2 m; alongside the body at most 0.97; supersonic from xi -38 to 18 m; absolute pressure at the front end of the tunnel 291 Pa
+
+before their own onset: largest difference of the end pressures against FV
+   380 km/h moc-cubic    : Mach 1 after 76.8 s (4.2 s before FV); T1 within 15 Pa, T5 within 38 Pa
+   380 km/h moc-cubiclim : Mach 1 after 77.8 s (3.2 s before FV); T1 within 10 Pa, T5 within 7 Pa
+   380 km/h moc-linear   : Mach 1 after 69.6 s (11.4 s before FV); T1 within 17 Pa, T5 within 49 Pa
+   420 km/h moc-cubic    : Mach 1 after 50.4 s (7.7 s before FV); T1 within 15 Pa, T5 within 13 Pa
+   420 km/h moc-cubiclim : Mach 1 after 52.4 s (5.7 s before FV); T1 within 10 Pa, T5 within 3 Pa
+   420 km/h moc-linear   : Mach 1 after 45.5 s (12.6 s before FV); T1 within 28 Pa, T5 within 8 Pa
+   420 km/h FV: largest step of the Mach record between two records 0.048
+   500 km/h FV: largest step of the Mach record between two records 0.064
+   600 km/h FV: largest step of the Mach record between two records 0.092
+
+====================================================================================================
+Appendix C - the parts of friction and of the closed ends
+====================================================================================================
+closed tunnel WITHOUT friction (fast1):
+   380 km/h hllc         : largest Mach 0.81, highest T5 578 Pa, largest mass change 0.00 %
+   380 km/h moc-cubic    : largest Mach 0.82, highest T5 535 Pa, largest mass change 0.03 %
+   380 km/h moc-cubiclim : largest Mach 0.82, highest T5 607 Pa, largest mass change 0.10 %
+   380 km/h moc-linear   : largest Mach 0.84, highest T5 454 Pa, largest mass change 0.63 %
+   420 km/h hllc         : largest Mach 1.21, highest T5 1311 Pa, largest mass change 0.00 %; Mach 1 from 29.4 s (vehicle at 420 km/h) for 49 s
+   420 km/h moc-cubic    : largest Mach 2.20, highest T5 953 Pa, largest mass change 19.99 %; Mach 1 from 28.9 s (vehicle at 416 km/h) for 25 s; lost at the stop 0.0 %, at the end nan %, rate while moving 0.00 %/s; broke down at 54.0 s
+   420 km/h moc-cubiclim : largest Mach 2.48, highest T5 1348 Pa, largest mass change 88.75 %; Mach 1 from 29.0 s (vehicle at 418 km/h) for 106 s; lost at the stop 68.1 %, at the end 88.8 %, rate while moving 0.89 %/s
+   420 km/h moc-linear   : largest Mach 2.09, highest T5 643 Pa, largest mass change 82.49 %; Mach 1 from 28.3 s (vehicle at 408 km/h) for 107 s; lost at the stop 69.5 %, at the end 82.5 %, rate while moving 0.90 %/s
+   600 km/h hllc         : largest Mach 1.80, highest T5 8044 Pa, largest mass change 0.00 %; Mach 1 from 29.4 s (vehicle at 423 km/h) for 49 s
+   600 km/h moc-cubic    : largest Mach 2.20, highest T5 8110 Pa, largest mass change 72.71 %; Mach 1 from 28.9 s (vehicle at 416 km/h) for 73 s; lost at the stop 41.2 %, at the end 72.7 %, rate while moving 0.95 %/s; broke down at 102.3 s
+   600 km/h moc-cubiclim : largest Mach 2.44, highest T5 8079 Pa, largest mass change 88.31 %; Mach 1 from 29.0 s (vehicle at 418 km/h) for 96 s; lost at the stop 61.7 %, at the end 88.3 %, rate while moving 0.94 %/s
+   600 km/h moc-linear   : largest Mach 2.12, highest T5 7238 Pa, largest mass change 80.80 %; Mach 1 from 28.3 s (vehicle at 408 km/h) for 97 s; lost at the stop 64.4 %, at the end 80.8 %, rate while moving 0.97 %/s
+   380 km/h FV, start of the run at speed: relative Mach number arriving 0.30, alongside the body 0.74
+
+long tunnel WITH friction (tube ... fric), 2 m grid, 20 s at speed:
+   320 km/h FV: largest Mach 1 s after the speed is reached 0.471, at the end 0.487 (rise 0.016); arriving Mach number 0.211, front end of the body 0.42, rear end 0.49; air 20 m ahead 16.2 m/s; pressure difference across the vehicle 1802 -> 1910 Pa
+   380 km/h FV: largest Mach 1 s after the speed is reached 0.579, at the end 0.611 (rise 0.032); arriving Mach number 0.236, front end of the body 0.49, rear end 0.61; air 20 m ahead 23.6 m/s; pressure difference across the vehicle 2536 -> 2849 Pa
+   420 km/h FV: largest Mach 1 s after the speed is reached 0.665, at the end 0.718 (rise 0.053); arriving Mach number 0.249, front end of the body 0.52, rear end 0.72; air 20 m ahead 29.7 m/s; pressure difference across the vehicle 3222 -> 3654 Pa
+   460 km/h FV: largest Mach 1 s after the speed is reached 0.775, at the end 0.884 (rise 0.109); arriving Mach number 0.258, front end of the body 0.55, rear end 0.88; air 20 m ahead 36.8 m/s; pressure difference across the vehicle 3904 -> 4648 Pa
+   600 km/h FV: largest Mach 1 s after the speed is reached 1.397, at the end 1.549 (rise 0.153); arriving Mach number 0.267, front end of the body 0.57, rear end 1.02; air 20 m ahead 68.5 m/s; pressure difference across the vehicle 7195 -> 9805 Pa
+   420 km/h: hllc: p_1 2751 Pa, drag 53.80 kN, largest Mach 0.71; moc-cubic: p_1 2734 Pa, drag 53.39 kN, largest Mach 0.72; moc-cubiclim: p_1 2750 Pa, drag 53.58 kN, largest Mach 0.72; moc-linear: p_1 2736 Pa, drag 56.91 kN, largest Mach 0.72
+   460 km/h: hllc: p_1 3614 Pa, drag 68.13 kN, largest Mach 0.88; moc-cubic: p_1 3588 Pa, drag 67.64 kN, largest Mach 0.92; moc-cubiclim: p_1 3607 Pa, drag 67.86 kN, largest Mach 0.90; moc-linear: p_1 3542 Pa, drag 77.80 kN, largest Mach 1.02, supersonic from xi 6 to 20 m, p at the tail tip 972 Pa
+   600 km/h: hllc: p_1 8453 Pa, drag 149.82 kN, largest Mach 1.54, supersonic from xi 10 to 20 m, p at the tail tip -933 Pa; moc-cubic: broke down; moc-cubiclim: p_1 8465 Pa, drag 194.55 kN, largest Mach 1.95, supersonic from xi -92 to 20 m, p at the tail tip -12547 Pa; moc-linear: p_1 8199 Pa, drag 196.32 kN, largest Mach 1.94, supersonic from xi -88 to 22 m, p at the tail tip -12527 Pa
+
+closed tunnel WITH friction (fast3), FV: state at the onset (or at the end of the run at speed)
+   350 km/h: no choking; end of the run at speed at 91.0 s, vehicle at 350 km/h: arriving Mach number 0.247, front end of the body 0.51, rear end 0.78
+   380 km/h: onset at 80.9 s, vehicle at 380 km/h: arriving Mach number 0.254, front end of the body 0.54, rear end 0.99
+   420 km/h: onset at 58.2 s, vehicle at 420 km/h: arriving Mach number 0.257, front end of the body 0.54, rear end 0.99
+   500 km/h: onset at 32.6 s, vehicle at 469 km/h: arriving Mach number 0.263, front end of the body 0.56, rear end 1.00
