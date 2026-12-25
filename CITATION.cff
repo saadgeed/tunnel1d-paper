@@ -10,7 +10,6 @@ authors:
     given-names: "Mohammad"
     orcid: "https://orcid.org/0009-0003-5044-6799"
     affiliation: "GEED Simulations Pvt Ltd"
-  # TODO(co-authors, if any, and the order)
 keywords:
   - tunnel aerodynamics
   - method of characteristics
@@ -25,6 +24,5 @@ preferred-citation:
     - family-names: "Saad"
       given-names: "Mohammad"
       orcid: "https://orcid.org/0009-0003-5044-6799"
-    # TODO(co-authors, if any, and the order)
   year: 2026
   notes: "Manuscript submitted for publication"

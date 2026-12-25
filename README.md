@@ -2,7 +2,7 @@
 
 Program and data of the paper
 
-> M. Saad TODO(co-authors), *Comparison of finite-volume and characteristics schemes for subsonic and
+> M. Saad, *Comparison of finite-volume and characteristics schemes for subsonic and
 > choked train-induced tunnel flows*. Manuscript submitted for publication, 2026.
 
 The paper computes the same flows with two kinds of scheme and compares them with exact solutions:
